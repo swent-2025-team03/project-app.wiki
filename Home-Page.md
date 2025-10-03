@@ -1,8 +1,0 @@
-# AgriHealth Alert Wiki
-Welcome to the AgriHealth Alert project wiki! This wiki contains all the detailed documentation for our project, including team processes, system requirements, and architecture.
-
-## Quick Links
-- [Team Process](Team-Process)
-- [Requirements](Requirements)
-- [Architecture](Architecture)
-- [Meeting Notes](Meeting-Notes)
