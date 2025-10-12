@@ -26,6 +26,7 @@ This page defines how our team organizes and collaborates during the project.
 - `feature/<short-description>` → new features  
 - `bugfix/<issue-number>` → bug fixes  
 - `hotfix/<short-description>` → urgent fixes  
+- `test/<short-description>` → adding new tests afterward
 - `main` branch is always deployable
 
 ## 4. Stand-Up Meetings
