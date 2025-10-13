@@ -30,7 +30,7 @@ This page defines how our team organizes and collaborates during the project.
 - `main` branch is always deployable
 
 ## 4. Stand-Up Meetings
-- On Telegram, three times a week (Sun, Tue, Thu)
+- On Telegram, three times a week (Sat, Tue, Thu)
 
 ## 5. Scrum Roles
 - Each Sprint has:
@@ -50,4 +50,4 @@ A task/feature is considered done when:
 - Documentation updated
 - Branch merged into main
 
-_Last Updated: 29.09.2025_
+_Last Updated: 13.10.2025_
