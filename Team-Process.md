@@ -15,7 +15,7 @@ This page defines how our team organizes and collaborates during the project.
   - Tests and correctness
 
 ## 2. Communication Protocol
-- Telegram: Sunday, Tuesday, Thursday
+- Telegram: Saturday, Tuesday, Thursday
 - In-person meetings: Mondays 10:00–12:00
 - Complex merges/conflicts:
   - Notify the team immediately on Telegram
