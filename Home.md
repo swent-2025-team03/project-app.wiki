@@ -7,3 +7,4 @@ Welcome to the AgriHealth Alert project wiki! This wiki contains all the detaile
 - [Architecture](Architecture)
 - [Meeting Notes](Meeting-Notes)
 - [Individual Retrospectives](Individual-Retrospectives)
+- [Build Log]()
