@@ -1,0 +1,19 @@
+# Build Log
+This page gives a log of the different builds.
+
+Each build is automatically created by GitHub Actions whenever code is pushed.
+
+A build can be manually created by pressing the "Run workflow button" in Actions → build-apk.yml.  
+
+Click the **Actions** links below to download the corresponding APK artifacts.
+
+---
+
+## Latest Builds
+
+| Version | Branch | Build Date | Download |
+|----------|---------|-------------|-----------|
+| v1.1.0 | `first build` | 2025-13-10 | [View Action](https://github.com/swent-2025-team03/project-app/actions/runs/18460697000) |
+
+> **Tip:** You can find all historical builds under  
+> [**Actions → build-apk.yml**](https://github.com/swent-2025-team03/project-app/actions/workflows/build-apk.yml)
