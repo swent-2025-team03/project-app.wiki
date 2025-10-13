@@ -13,4 +13,4 @@ This page contains useful links and references related to the project: including
 
 ## Architecture & Diagrams
 
-- **Excalidraw (Architecture Diagram):** [View diagram](https://excalidraw.com/#json=nVIprjRW9BNEMfNqHYDz3,V1caB8agJVAkXTzPymubxg)
+- **Excalidraw (Architecture Diagram):** [View diagram](https://excalidraw.com/#json=r5Zn5S2D1tp1uhYqdp2N7,Ctgw8q5ypULYMVr0neg09g)
