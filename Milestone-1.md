@@ -17,5 +17,5 @@ Here are the links that are needed for Milestone 1:
     - [Nicolas's Individual Retrospective](TODO put link)
     - [Alain's Individual Retrospective](TODO put link)
 
-Here is the a screenshot of our Architecture Diagram:
+Here is a screenshot of our Architecture Diagram:
 <img width="2018" height="1078" alt="image" src="https://github.com/user-attachments/assets/8bcbdfac-3046-4c81-adf4-8923641616e8" />
