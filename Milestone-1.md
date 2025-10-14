@@ -1,0 +1,21 @@
+## Links
+
+Here are the links that are needed for Milestone 1:
+- [Figma link](https://www.figma.com/design/c57y3MH6zUHQA119zAUud8/AgriHealth-Premium?node-id=0-1&p=f&t=GHzDq8QCPL3GDJvy-0)
+- [Architecture Diagram](https://excalidraw.com/#json=r5Zn5S2D1tp1uhYqdp2N7,Ctgw8q5ypULYMVr0neg09g)
+- [Product/Sprint Backlog](https://github.com/orgs/swent-2025-team03/projects/1)
+- [Code Repo (Branch M1)](https://github.com/swent-2025-team03/project-app/tree/M1)
+- Scrum Process Documents
+    - [Stand Up Meeting](https://docs.google.com/spreadsheets/d/1GDyxeKw4TJMet1N3teLIMxRbwGFyZg_QKlU0qP5ueRE/edit?gid=0#gid=0)
+    - [Team Retrospective](https://docs.google.com/spreadsheets/d/1uGb5xY48B29rcw4LQbn31KOXkYdxLiZTQP4QtVSi-x8/edit?gid=1270028569#gid=1270028569)
+- Individual Retrospective
+    - [Meika's Individual Retrospective](https://docs.google.com/spreadsheets/d/1LI9oryRtggOs_zQ4V-9SLZO1YNW6SV6AgcVJNnYOLng/edit?usp=sharing)
+    - [Nils's Individual Retrospective](https://docs.google.com/spreadsheets/d/1wVNurDR0wItThDhfwaezVXoW9ykSzvFUXBwAHCveCqI/edit?pli=1&gid=1732452240#gid=1732452240)
+    - [Adam Franco's Individual Retrospective](TODO put link)
+    - [Adam Cohen's Individual Retrospective](https://docs.google.com/spreadsheets/d/1LU1wN8XhXo1X_iJjMTK1Guw7Nb4qmAel5WVTHBmR5Ns/edit?gid=0#gid=0)
+    - [Kevin's Individual Retrospective](https://docs.google.com/spreadsheets/d/1cxV0EjFeg_6Fxmv5NKro6-mcE0FMLBaUuRtfCBP4tNM)
+    - [Nicolas's Individual Retrospective](TODO put link)
+    - [Alain's Individual Retrospective](TODO put link)
+
+Here is the a screenshot of our Architecture Diagram:
+<img width="2018" height="1078" alt="image" src="https://github.com/user-attachments/assets/8bcbdfac-3046-4c81-adf4-8923641616e8" />
