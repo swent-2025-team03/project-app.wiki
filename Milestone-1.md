@@ -5,6 +5,7 @@ Here are the links that are needed for Milestone 1:
 - [Architecture Diagram](https://excalidraw.com/#json=r5Zn5S2D1tp1uhYqdp2N7,Ctgw8q5ypULYMVr0neg09g)
 - [Product/Sprint Backlog](https://github.com/orgs/swent-2025-team03/projects/1)
 - [Code Repo (Branch M1)](https://github.com/swent-2025-team03/project-app/tree/M1)
+- [Get the APK](https://github.com/swent-2025-team03/project-app/wiki/APK-Builds)
 - Scrum Process Documents
     - [Stand Up Meeting](https://docs.google.com/spreadsheets/d/1GDyxeKw4TJMet1N3teLIMxRbwGFyZg_QKlU0qP5ueRE/edit?gid=0#gid=0)
     - [Team Retrospective](https://docs.google.com/spreadsheets/d/1uGb5xY48B29rcw4LQbn31KOXkYdxLiZTQP4QtVSi-x8/edit?gid=1270028569#gid=1270028569)
