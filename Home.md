@@ -13,4 +13,7 @@ Welcome to the AgriHealth Alert project wiki! This wiki contains all the detaile
 If you are a Swent coach looking for all the ressources for a specific Milestone, please follow one of these links:
 
 [Milestone 1](https://github.com/swent-2025-team03/project-app/wiki/Milestone-1)
+
 [Milestone 2](https://github.com/swent-2025-team03/project-app/wiki/Milestone-2)
+
+[Milestone 3](https://github.com/swent-2025-team03/project-app/wiki/Milestone-3)
