@@ -16,7 +16,7 @@ Here are the links that are needed for Milestone 1:
     - [Adam Cohen's Individual Retrospective](https://docs.google.com/spreadsheets/d/1LU1wN8XhXo1X_iJjMTK1Guw7Nb4qmAel5WVTHBmR5Ns/edit?gid=0#gid=0)
     - [Kevin's Individual Retrospective](https://docs.google.com/spreadsheets/d/1cxV0EjFeg_6Fxmv5NKro6-mcE0FMLBaUuRtfCBP4tNM)
     - [Nicolas's Individual Retrospective](https://docs.google.com/spreadsheets/d/1qMdXxf-D1B8-umQMLdt93GjM9I_HAG8I28CStdwGgMg/edit?gid=0#gid=0)
-    - [Alain's Individual Retrospective](TODO put link)
+    - [Alain's Individual Retrospective](https://docs.google.com/spreadsheets/d/13peND4KSbV7gjwfipZ0NZKDLOQOkc1BUTyGXDlDP2Sc/edit?usp=sharing)
 
 Here is a screenshot of our Architecture Diagram:
 <img width="2018" height="1078" alt="image" src="https://github.com/user-attachments/assets/8bcbdfac-3046-4c81-adf4-8923641616e8" />
