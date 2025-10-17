@@ -14,7 +14,7 @@ Here are the links that are needed for Milestone 1:
     - [Nils's Individual Retrospective](https://docs.google.com/spreadsheets/d/1wVNurDR0wItThDhfwaezVXoW9ykSzvFUXBwAHCveCqI/edit?pli=1&gid=1732452240#gid=1732452240)
     - [Adam Franco's Individual Retrospective](https://docs.google.com/spreadsheets/d/16BDhNvBbOCTpSBY-qYIShbQkNvpkplAjl3mflB_a6R4/edit?gid=391494174#gid=391494174)
     - [Adam Cohen's Individual Retrospective](https://docs.google.com/spreadsheets/d/1LU1wN8XhXo1X_iJjMTK1Guw7Nb4qmAel5WVTHBmR5Ns/edit?gid=0#gid=0)
-    - [Kevin's Individual Retrospective](https://docs.google.com/spreadsheets/d/1cxV0EjFeg_6Fxmv5NKro6-mcE0FMLBaUuRtfCBP4tNM)
+    - [Kevin's Individual Retrospective](https://docs.google.com/spreadsheets/d/1BZw7yAzDaH2PgD5IVvZPXDJGHKwrJxHCie3y66vhpWg)
     - [Nicolas's Individual Retrospective](https://docs.google.com/spreadsheets/d/1qMdXxf-D1B8-umQMLdt93GjM9I_HAG8I28CStdwGgMg/edit?gid=0#gid=0)
     - [Alain's Individual Retrospective](https://docs.google.com/spreadsheets/d/13peND4KSbV7gjwfipZ0NZKDLOQOkc1BUTyGXDlDP2Sc/edit?usp=sharing)
 
