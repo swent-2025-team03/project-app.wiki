@@ -1,1 +1,23 @@
-TODO implement before Milestone 2
+## Links
+
+Here are the links that are needed for Milestone 1:
+- [Figma M2 version](TODO M2 version of Figma)
+- [Architecture Diagram](TODO M2 version of AD)
+- [Product/Sprint Backlog](https://github.com/orgs/swent-2025-team03/projects/1) TODO this time all details must be ready for all S6 tasks (all tasks assigned, tagged, and estimated)
+- [Code Repo (Branch M2)](TODO branch M2 with at least 2 E2E tests and 80% coverage, also one phone sensor, and one cloud service)
+- [Get the APK](https://github.com/swent-2025-team03/project-app/wiki/APK-Builds)
+- Scrum Process Documents
+    - [Stand Up Meeting](https://docs.google.com/spreadsheets/d/1GDyxeKw4TJMet1N3teLIMxRbwGFyZg_QKlU0qP5ueRE/edit?gid=0#gid=0)
+    - [Team Retrospective](https://docs.google.com/spreadsheets/d/1uGb5xY48B29rcw4LQbn31KOXkYdxLiZTQP4QtVSi-x8/edit?gid=1270028569#gid=1270028569)
+- Individual Retrospective
+    - [Meika's Individual Retrospective](https://docs.google.com/spreadsheets/d/1LI9oryRtggOs_zQ4V-9SLZO1YNW6SV6AgcVJNnYOLng/edit?usp=sharing)
+    - [Nils's Individual Retrospective](https://docs.google.com/spreadsheets/d/1wVNurDR0wItThDhfwaezVXoW9ykSzvFUXBwAHCveCqI/edit?pli=1&gid=1732452240#gid=1732452240)
+    - [Adam Franco's Individual Retrospective](https://docs.google.com/spreadsheets/d/16BDhNvBbOCTpSBY-qYIShbQkNvpkplAjl3mflB_a6R4/edit?gid=391494174#gid=391494174)
+    - [Adam Cohen's Individual Retrospective](https://docs.google.com/spreadsheets/d/1LU1wN8XhXo1X_iJjMTK1Guw7Nb4qmAel5WVTHBmR5Ns/edit?gid=0#gid=0)
+    - [Kevin's Individual Retrospective](https://docs.google.com/spreadsheets/d/1BZw7yAzDaH2PgD5IVvZPXDJGHKwrJxHCie3y66vhpWg)
+    - [Nicolas's Individual Retrospective](https://docs.google.com/spreadsheets/d/1qMdXxf-D1B8-umQMLdt93GjM9I_HAG8I28CStdwGgMg/edit?gid=0#gid=0)
+    - [Alain's Individual Retrospective](https://docs.google.com/spreadsheets/d/13peND4KSbV7gjwfipZ0NZKDLOQOkc1BUTyGXDlDP2Sc/edit?usp=sharing)
+
+Here is a screenshot of our Architecture Diagram:
+<img width="1194" height="532" alt="image" src="https://github.com/user-attachments/assets/e1c90926-9c27-46e0-a3e9-5e2cd361fd70" />
+
