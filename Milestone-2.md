@@ -1,6 +1,6 @@
 ## Links
 
-Here are the links that are needed for Milestone 1:
+Here are the links that are needed for Milestone 2:
 - [Figma M2 version](TODO M2 version of Figma)
 - [Architecture Diagram](https://excalidraw.com/#json=oMhM3bF_EBVVmxxKDGVld,zgtW8a2jp28XOnQ0v6Q67w)
 - [Product/Sprint Backlog](https://github.com/orgs/swent-2025-team03/projects/1) TODO this time all details must be ready for all S6 tasks (all tasks assigned, tagged, and estimated)
