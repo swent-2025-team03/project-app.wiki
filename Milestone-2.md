@@ -19,5 +19,4 @@ Here are the links that are needed for Milestone 2:
     - [Alain's Individual Retrospective](https://docs.google.com/spreadsheets/d/13peND4KSbV7gjwfipZ0NZKDLOQOkc1BUTyGXDlDP2Sc/edit?usp=sharing)
 
 Here is a screenshot of our Architecture Diagram:
-<img width="2388" height="1067" alt="image" src="https://github.com/user-attachments/assets/c5d1edac-f098-4ef6-bc07-c3c7ddd78f21" />
-
+<img width="1556" height="631" alt="image" src="https://github.com/user-attachments/assets/950b2ae3-6e39-4a13-b0d2-43c94169287a" />
