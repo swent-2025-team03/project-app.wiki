@@ -6,6 +6,7 @@ Here are the links that are needed for Milestone 2:
 - [Product/Sprint Backlog](https://github.com/orgs/swent-2025-team03/projects/1) TODO this time all details must be ready for all S6 tasks (all tasks assigned, tagged, and estimated)
 - [Code Repo (Branch M2)](TODO branch M2 with at least 2 E2E tests and 80% coverage, also one phone sensor, and one cloud service)
 - [Get the APK](https://github.com/swent-2025-team03/project-app/wiki/APK-Builds)
+- The epic we have been working on until know is the following: TODO
 - Scrum Process Documents
     - [Stand Up Meeting](https://docs.google.com/spreadsheets/d/1GDyxeKw4TJMet1N3teLIMxRbwGFyZg_QKlU0qP5ueRE/edit?gid=0#gid=0)
     - [Team Retrospective](https://docs.google.com/spreadsheets/d/1uGb5xY48B29rcw4LQbn31KOXkYdxLiZTQP4QtVSi-x8/edit?gid=1270028569#gid=1270028569)
