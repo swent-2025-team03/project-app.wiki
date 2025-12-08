@@ -6,7 +6,6 @@ Welcome to the AgriHealth Alert project wiki! This wiki contains all the detaile
 - [Team Process](Team-Process)
 - [App/ Project Architecture](Architecture)
 - [Build Log](https://github.com/swent-2025-team03/project-app/wiki/APK-Builds)
-- [Usefull Commands for the Project](https://github.com/swent-2025-team03/project-app/wiki/Usefull-Commands)
 
 ## Milestones
 If you are a Swent coach looking for all the ressources for a specific Milestone, please follow one of these links:
