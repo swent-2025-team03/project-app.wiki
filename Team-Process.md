@@ -2,7 +2,7 @@
 
 This page defines how our team organizes and collaborates during the project.
 
-First, here are a few usefull Team links:
+First, here are a few usefull Team links/ useful to know things:
 
 ### Individual Retrospective Link Table
 
@@ -10,10 +10,7 @@ First, here are a few usefull Team links:
 |-------------|-------------|-----------|-----------|--------------|--------------|----------|
 |[Link](https://docs.google.com/spreadsheets/d/16bMBradTUuOIqdIGiI_dOKHChz74QLmR31MHAAGrdAU/edit?usp=sharing)|[Link](https://docs.google.com/spreadsheets/d/1BZw7yAzDaH2PgD5IVvZPXDJGHKwrJxHCie3y66vhpWg)|[Link](https://docs.google.com/spreadsheets/d/1wVNurDR0wItThDhfwaezVXoW9ykSzvFUXBwAHCveCqI/edit?pli=1&gid=1732452240#gid=1732452240)|[Link](https://docs.google.com/spreadsheets/d/16BDhNvBbOCTpSBY-qYIShbQkNvpkplAjl3mflB_a6R4/edit?gid=391494174#gid=391494174)|wip|[Link](https://docs.google.com/spreadsheets/d/1qMdXxf-D1B8-umQMLdt93GjM9I_HAG8I28CStdwGgMg/edit?gid=0#gid=0)|wip|
 
-
-
-
-
+At the end of the page you can also find some useful commands for the project.
 
 ## 1. Code Review Process
 - All code changes submitted via Pull Requests (PRs)
@@ -63,4 +60,16 @@ A task/feature is considered done when:
 - Documentation updated
 - Branch merged into main
 
+## Useful Commands : 
+
+### Coverage Commands :
+
+1- `./gradlew ktfmtFormat` — format Kotlin code automatically (if the plugin is enabled).  
+2- `./gradlew createDebugCoverageReport` — run all tests and generate a code coverage report located in `app/build/reports/coverage/`.  
+3- `./gradlew cleanTest createDebugCoverageReport` — clean previous test data before generating a fresh coverage report.  
+
+**To open the coverage report:**  
+
+- open app/build/reports/coverage/debug/index.html (macOS/Linux)
+- start app\build\reports\coverage\debug\index.html (Windows)
 _Last Updated: 13.10.2025_
