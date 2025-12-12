@@ -7,10 +7,10 @@ Here are the links that are needed for Milestone 3:
 - EPICs: 
   - **Symptom Reporting and Veterinary Feedback**: Enable farmers to report animal health issues and receive professional feedback from veterinarians through the app.
   - **User & Office Management**: Allow farmers and veterinarians to manage their profiles (location, description, profile image...) and vets their Office.
-  - **Health Report History and Filters**: Give users access to visualized insights and historical trends on their reports, through tools like filters in the Overview Screen.
-  - **Notifications for Efficient Communication**: Provide the different users with a variaty of notifications and tools to communicate efficiently through different situation cases.
-  - **Offline Mode**: Improve resilience in low-connectivity rural environments to enable users to work while offline.
-  - **Authorities News Channe**: Give users easy access to structured News and Alerts issued by the authorities, visible on map for better understanding.
+  - **Health Report History and Filters**: Give users access to visualized insights on their reports, through tools like filters in the Overview Screen.
+  - **Notifications for Efficient Communication**: Provide the different users with a variaty of notifications and tools to respond efficiently to different situation cases.
+  - **Offline Mode**: Provide resilience in low-connectivity rural environments to enable users to work while offline.
+  - **Authorities News Channel and Data Collection**: Give users easy access to structured News and Alerts issued by the authorities, visible on map for better understanding. Also give users the choice to share their data with authorities for research purposes.
   - **Visit Planning & Map**: Provides tools like planner and map to users for logistical planning.
 - Scrum Process Documents
     - [Stand Up Meeting](https://docs.google.com/spreadsheets/d/1GDyxeKw4TJMet1N3teLIMxRbwGFyZg_QKlU0qP5ueRE/edit?gid=0#gid=0)
