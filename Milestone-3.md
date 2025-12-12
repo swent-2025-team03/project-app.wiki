@@ -2,12 +2,16 @@
 
 Here are the links that are needed for Milestone 3:
 - [Our Project's Documentation (Wiki)](https://github.com/swent-2025-team03/project-app/wiki)
-- [Figma M2 version](https://www.figma.com/design/c57y3MH6zUHQA119zAUud8/AgriHealth-Premium?version-id=2285613688611234892&node-id=2152-90&p=f&t=hmPmkBPh7QdUINfb-0)
-- [Architecture Diagram](https://excalidraw.com/#json=TjLvd8ESpPBjFktXZEwCk,p57yy27Fs7B3eW8SdfFjNw)
-- [Product/Sprint Backlog](https://github.com/orgs/swent-2025-team03/projects/1)
-- [Code Repo (Branch M2)](https://github.com/swent-2025-team03/project-app/tree/M2)
+- [Code Repo (Branch M3)](TODO branch M3)
 - [Get the APK](https://github.com/swent-2025-team03/project-app/wiki/APK-Builds)
-- EPIC: **Symptom Reporting and Veterinary Feedback**: Enable farmers to report animal health issues and receive professional feedback from veterinarians through the app.
+- EPICs: 
+  - **Symptom Reporting and Veterinary Feedback**: Enable farmers to report animal health issues and receive professional feedback from veterinarians through the app.
+  - **User & Office Management**: Allow farmers and veterinarians to manage their profiles (location, description, profile image...) and vets their Office.
+  - **Health Report History and Filters**: Give users access to visualized insights and historical trends on their reports, through tools like filters in the Overview Screen.
+  - **Notifications for Efficient Communication**: Provide the different users with a variaty of notifications and tools to communicate efficiently through different situation cases.
+  - **Offline Mode**: Improve resilience in low-connectivity rural environments to enable users to work while offline.
+  - **Authorities News Channe**: Give users easy access to structured News and Alerts issued by the authorities, visible on map for better understanding.
+  - **Visit Planning & Map**: Provides tools like planner and map to users for logistical planning.
 - Scrum Process Documents
     - [Stand Up Meeting](https://docs.google.com/spreadsheets/d/1GDyxeKw4TJMet1N3teLIMxRbwGFyZg_QKlU0qP5ueRE/edit?gid=0#gid=0)
     - [Team Retrospective](https://docs.google.com/spreadsheets/d/1uGb5xY48B29rcw4LQbn31KOXkYdxLiZTQP4QtVSi-x8/edit?gid=1270028569#gid=1270028569)
