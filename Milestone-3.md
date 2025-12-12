@@ -1,6 +1,7 @@
 ## Links
 
-Here are the links that are needed for Milestone 2:
+Here are the links that are needed for Milestone 3:
+- [Our Project's Documentation (Wiki)](https://github.com/swent-2025-team03/project-app/wiki)
 - [Figma M2 version](https://www.figma.com/design/c57y3MH6zUHQA119zAUud8/AgriHealth-Premium?version-id=2285613688611234892&node-id=2152-90&p=f&t=hmPmkBPh7QdUINfb-0)
 - [Architecture Diagram](https://excalidraw.com/#json=TjLvd8ESpPBjFktXZEwCk,p57yy27Fs7B3eW8SdfFjNw)
 - [Product/Sprint Backlog](https://github.com/orgs/swent-2025-team03/projects/1)
