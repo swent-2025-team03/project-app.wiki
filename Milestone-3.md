@@ -23,3 +23,5 @@ Here are the links that are needed for Milestone 3:
     - [Kevin's Individual Retrospective](https://docs.google.com/spreadsheets/d/1BZw7yAzDaH2PgD5IVvZPXDJGHKwrJxHCie3y66vhpWg)
     - [Nicolas's Individual Retrospective](https://docs.google.com/spreadsheets/d/1qMdXxf-D1B8-umQMLdt93GjM9I_HAG8I28CStdwGgMg/edit?gid=0#gid=0)
     - [Alain's Individual Retrospective](https://docs.google.com/spreadsheets/d/13peND4KSbV7gjwfipZ0NZKDLOQOkc1BUTyGXDlDP2Sc/edit?usp=sharing)
+
+If you are interested, here you can also find [a named M3 version of our Figma](TODO add final link) or [our final Architecture Diagram](). Hope you enjoy going through them!
