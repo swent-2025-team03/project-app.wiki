@@ -21,4 +21,4 @@ Here are the links that are needed for Milestone 3:
     - [Nicolas's Individual Retrospective](https://docs.google.com/spreadsheets/d/1qMdXxf-D1B8-umQMLdt93GjM9I_HAG8I28CStdwGgMg/edit?gid=0#gid=0)
     - [Alain's Individual Retrospective](https://docs.google.com/spreadsheets/d/13peND4KSbV7gjwfipZ0NZKDLOQOkc1BUTyGXDlDP2Sc/edit?usp=sharing)
 
-If you are interested, here you can also find [a named M3 version of our Figma](TODO add final link) or [our final Architecture Diagram](). We hope you enjoy going through them!
+If you are interested, here you can also find [a named M3 version of our Figma](https://www.figma.com/design/c57y3MH6zUHQA119zAUud8/AgriHealth-Premium?version-id=2297843508636027296&node-id=2152-89&p=f&t=92zaoDoeEV3OpvOU-0) or [our final Architecture Diagram](). We hope you enjoy going through them!
