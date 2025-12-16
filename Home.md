@@ -1,6 +1,8 @@
 # AgriHealth Alert Wiki
 Welcome to the AgriHealth Alert project wiki! This wiki contains all the detailed documentation for our project, including team processes, system requirements, and architecture.
 
+If you are looking for our README, please follow this [link](https://github.com/swent-2025-team03/project-app) to the home page of our GitHub project.
+
 ## Quick Links
 - [Course Requirements](Requirements)
 - [Team Process](Team-Process)
