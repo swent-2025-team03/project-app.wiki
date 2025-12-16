@@ -5,8 +5,8 @@ Here are the links that are needed for Milestone 3:
 - [Code Repo (Branch M3)](TODO branch M3)
 - [Get the APK](https://github.com/swent-2025-team03/project-app/wiki/APK-Builds)
 - EPICs: 
-  - **Symptom Reporting and Veterinary Feedback**: Enable farmers to report animal health issues and receive professional feedback from veterinarians through the app.
-  - **User & Office Management**: Allow farmers and veterinarians to manage their profiles (location, description, profile image...) and vets their Office.
+  - **Symptom Reporting and Veterinary Feedback**: Enable farmers to report animal health issues and receive professional feedback from veterinarians through the app. Farmers can upload and image and select a location on the map. Vets can see these and add the visit for said report in their planner screen. On their respective overview screens, user can filter their past reports for better visualization.
+  - **User & Office Management**: Allow farmers and veterinarians to manage their profiles (location, description, profile image...) and vets their Office. Users can also see the profile of entities (users or offices) they are connected to.
   - **Notifications for Efficient Communication**: Provide the different users with a variaty of notifications and tools to respond efficiently to different situation cases.
   - **Authorities News Channel and Data Collection**: Give users easy access to structured News and Alerts issued by the authorities, visible on map for better understanding. Also give users the choice to share their data with authorities for research purposes.
 - Scrum Process Documents
