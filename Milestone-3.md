@@ -2,7 +2,7 @@
 
 Here are the links that are needed for Milestone 3:
 - [Our Project's Documentation (Wiki)](https://github.com/swent-2025-team03/project-app/wiki)
-- [Code Repo (Branch M3)](TODO branch M3)
+- [Code Repo (Branch M3)](https://github.com/swent-2025-team03/project-app/tree/M3)
 - [Get the APK](https://github.com/swent-2025-team03/project-app/wiki/APK-Builds)
 - EPICs: 
   - **Symptom Reporting and Veterinary Feedback**: Enable farmers to report animal health issues and receive professional feedback from veterinarians through the app. Farmers can upload and image and select a location on the map. Vets can see these and add the visit for said report in their planner screen. On their respective overview screens, user can filter their past reports for better visualization.
