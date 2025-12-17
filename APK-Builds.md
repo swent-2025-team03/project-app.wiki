@@ -13,6 +13,7 @@ Click the **Actions** links below to download the corresponding APK artifacts.
 
 | Version | Branch | Build Date | Download |
 |----------|---------|-------------|-----------|
+| v1.4.0 | `M3 build` | 2025-17-11 | [View Action](https://github.com/swent-2025-team03/project-app/actions/runs/20318023062) |
 | v1.3.0 | `M2 build` | 2025-13-11 | [View Action](https://github.com/swent-2025-team03/project-app/actions/runs/19348014121) |
 | v1.2.0 | `M1 build` | 2025-16-10 | [View Action](https://github.com/swent-2025-team03/project-app/actions/runs/18543727236) |
 | v1.1.0 | `first build` | 2025-13-10 | [View Action](https://github.com/swent-2025-team03/project-app/actions/runs/18460697000) |
